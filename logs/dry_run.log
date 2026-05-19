@@ -1,0 +1,263 @@
+PS D:\nura-assignment> go run main.go
+2026-05-19T19:13:37.552+0530    INFO    nura-assignment/main.go:154     configuration loaded    {"base_url": "https://interview.nuraemobility.co.in", "total_messages": 30}
+2026-05-19T19:13:38.577+0530    INFO    nura-assignment/main.go:172     health check passed successfully
+2026-05-19T19:13:38.850+0530    INFO    nura-assignment/main.go:179     server state successfully reset
+2026-05-19T19:13:39.765+0530    INFO    nura-assignment/main.go:61      websocket connected
+2026-05-19T19:13:39.765+0530    INFO    nura-assignment/main.go:84      Sending message {"seq": 1, "payload": "ping 1"}
+2026-05-19T19:13:40.018+0530    INFO    nura-assignment/main.go:35      webSocket echo received {"counter": 1}
+2026-05-19T19:13:40.030+0530    INFO    controller/processor.go:68      message printed {"source": "websocket", "label": "recieved normally ", "counter": 1, "echo": "ping 1", "ts": 1779198219650}
+2026-05-19T19:13:49.771+0530    INFO    nura-assignment/main.go:84      Sending message {"seq": 2, "payload": "ping 2"}
+2026-05-19T19:13:50.047+0530    WARN    nura-assignment/main.go:24      receiver stopped        {"error": "websocket: close 1011 (internal server error): Injected error"}
+main.startReceiver.func1
+        D:/nura-assignment/main.go:24
+2026-05-19T19:13:59.779+0530    INFO    nura-assignment/main.go:84      Sending message {"seq": 3, "payload": "ping 3"}
+2026-05-19T19:13:59.779+0530    WARN    nura-assignment/main.go:108     write failed, reconnecting...   {"seq": 3, "error": "websocket: close sent"}
+main.sendMessages
+        D:/nura-assignment/main.go:108
+main.main
+        D:/nura-assignment/main.go:198
+runtime.main
+        C:/Program Files/Go/src/runtime/proc.go:271
+2026-05-19T19:14:00.757+0530    INFO    nura-assignment/main.go:61      websocket connected
+2026-05-19T19:14:00.757+0530    INFO    nura-assignment/main.go:84      Sending message {"seq": 3, "payload": "ping 3"}
+2026-05-19T19:14:01.020+0530    WARN    nura-assignment/main.go:24      receiver stopped        {"error": "websocket: close 1011 (internal server error): Injected error"}
+main.startReceiver.func1
+        D:/nura-assignment/main.go:24
+2026-05-19T19:14:10.766+0530    INFO    nura-assignment/main.go:84      Sending message {"seq": 4, "payload": "ping 4"}
+2026-05-19T19:14:10.766+0530    WARN    nura-assignment/main.go:108     write failed, reconnecting...   {"seq": 4, "error": "websocket: close sent"}
+main.sendMessages
+        D:/nura-assignment/main.go:108
+main.main
+        D:/nura-assignment/main.go:198
+runtime.main
+        C:/Program Files/Go/src/runtime/proc.go:271
+2026-05-19T19:14:11.611+0530    INFO    nura-assignment/main.go:61      websocket connected
+2026-05-19T19:14:11.611+0530    INFO    nura-assignment/main.go:84      Sending message {"seq": 4, "payload": "ping 4"}
+2026-05-19T19:14:11.862+0530    INFO    nura-assignment/main.go:35      webSocket echo received {"counter": 4}
+2026-05-19T19:14:11.862+0530    WARN    controller/processor.go:45      gap detected, queuing this message      {"expected": 2, "received": 4}
+nura-mobility-client/controller.(*MessageOrderManager).ProcessIncomingMessage
+        D:/nura-assignment/controller/processor.go:45
+main.startReceiver.func1
+        D:/nura-assignment/main.go:42
+2026-05-19T19:14:11.876+0530    INFO    controller/synchronizer.go:13   fetching server history to recover gaps {"expected_counter": 2}
+2026-05-19T19:14:12.328+0530    INFO    controller/synchronizer.go:21   Server history received {"total_messages_processed_by_server": 4}
+2026-05-19T19:14:12.329+0530    INFO    controller/processor.go:68      message printed {"source": "recovered message ", "label": "message was not echoed by the server and had to be recovered", "counter": 2, "echo": "ping 2", "ts": 1779198229663}
+2026-05-19T19:14:12.329+0530    INFO    controller/processor.go:68      message printed {"source": "recovered message ", "label": "message was not echoed by the server and had to be recovered", "counter": 3, "echo": "ping 3", "ts": 1779198240638}
+2026-05-19T19:14:12.329+0530    INFO    controller/processor.go:87      message printed {"source": "queue", "label": "message was stored in a queue", "counter": 4, "echo": "ping 4", "ts": 1779198251491}
+2026-05-19T19:14:21.617+0530    INFO    nura-assignment/main.go:84      Sending message {"seq": 5, "payload": "ping 5"}
+2026-05-19T19:14:21.882+0530    WARN    nura-assignment/main.go:24      receiver stopped        {"error": "websocket: close 1011 (internal server error): Injected error"}
+main.startReceiver.func1
+        D:/nura-assignment/main.go:24
+2026-05-19T19:14:31.625+0530    INFO    nura-assignment/main.go:84      Sending message {"seq": 6, "payload": "ping 6"}
+2026-05-19T19:14:31.626+0530    WARN    nura-assignment/main.go:108     write failed, reconnecting...   {"seq": 6, "error": "websocket: close sent"}
+main.sendMessages
+        D:/nura-assignment/main.go:108
+main.main
+        D:/nura-assignment/main.go:198
+runtime.main
+        C:/Program Files/Go/src/runtime/proc.go:271
+2026-05-19T19:14:32.503+0530    INFO    nura-assignment/main.go:61      websocket connected
+2026-05-19T19:14:32.503+0530    INFO    nura-assignment/main.go:84      Sending message {"seq": 6, "payload": "ping 6"}
+2026-05-19T19:14:32.821+0530    INFO    nura-assignment/main.go:35      webSocket echo received {"counter": 6}
+2026-05-19T19:14:32.858+0530    WARN    controller/processor.go:45      gap detected, queuing this message      {"expected": 5, "received": 6}
+nura-mobility-client/controller.(*MessageOrderManager).ProcessIncomingMessage
+        D:/nura-assignment/controller/processor.go:45
+main.startReceiver.func1
+        D:/nura-assignment/main.go:42
+2026-05-19T19:14:32.868+0530    INFO    controller/synchronizer.go:13   fetching server history to recover gaps {"expected_counter": 5}
+2026-05-19T19:14:33.259+0530    INFO    controller/synchronizer.go:21   Server history received {"total_messages_processed_by_server": 6}
+2026-05-19T19:14:33.259+0530    INFO    controller/processor.go:68      message printed {"source": "recovered message ", "label": "message was not echoed by the server and had to be recovered", "counter": 5, "echo": "ping 5", "ts": 1779198261498}
+2026-05-19T19:14:33.259+0530    INFO    controller/processor.go:87      message printed {"source": "queue", "label": "message was stored in a queue", "counter": 6, "echo": "ping 6", "ts": 1779198272384}
+2026-05-19T19:14:42.507+0530    INFO    nura-assignment/main.go:84      Sending message {"seq": 7, "payload": "ping 7"}
+2026-05-19T19:14:42.771+0530    WARN    nura-assignment/main.go:24      receiver stopped        {"error": "websocket: close 1011 (internal server error): Injected error"}
+main.startReceiver.func1
+        D:/nura-assignment/main.go:24
+2026-05-19T19:14:52.507+0530    INFO    nura-assignment/main.go:84      Sending message {"seq": 8, "payload": "ping 8"}
+2026-05-19T19:14:52.507+0530    WARN    nura-assignment/main.go:108     write failed, reconnecting...   {"seq": 8, "error": "websocket: close sent"}
+main.sendMessages
+        D:/nura-assignment/main.go:108
+main.main
+        D:/nura-assignment/main.go:198
+runtime.main
+        C:/Program Files/Go/src/runtime/proc.go:271
+2026-05-19T19:14:53.384+0530    INFO    nura-assignment/main.go:61      websocket connected
+2026-05-19T19:14:53.391+0530    INFO    nura-assignment/main.go:84      Sending message {"seq": 8, "payload": "ping 8"}
+2026-05-19T19:15:03.398+0530    INFO    nura-assignment/main.go:84      Sending message {"seq": 9, "payload": "ping 9"}
+2026-05-19T19:15:03.668+0530    INFO    nura-assignment/main.go:35      webSocket echo received {"counter": 9}
+2026-05-19T19:15:03.670+0530    WARN    controller/processor.go:45      gap detected, queuing this message      {"expected": 7, "received": 9}
+nura-mobility-client/controller.(*MessageOrderManager).ProcessIncomingMessage
+        D:/nura-assignment/controller/processor.go:45
+main.startReceiver.func1
+        D:/nura-assignment/main.go:42
+2026-05-19T19:15:03.670+0530    INFO    controller/synchronizer.go:13   fetching server history to recover gaps {"expected_counter": 7}
+2026-05-19T19:15:04.036+0530    INFO    controller/synchronizer.go:21   Server history received {"total_messages_processed_by_server": 9}
+2026-05-19T19:15:04.036+0530    INFO    controller/processor.go:68      message printed {"source": "recovered message ", "label": "message was not echoed by the server and had to be recovered", "counter": 7, "echo": "ping 7", "ts": 1779198282388}
+2026-05-19T19:15:04.037+0530    INFO    controller/processor.go:68      message printed {"source": "recovered message ", "label": "message was not echoed by the server and had to be recovered", "counter": 8, "echo": "ping 8", "ts": 1779198293268}
+2026-05-19T19:15:04.037+0530    INFO    controller/processor.go:87      message printed {"source": "queue", "label": "message was stored in a queue", "counter": 9, "echo": "ping 9", "ts": 1779198303276}
+2026-05-19T19:15:13.400+0530    INFO    nura-assignment/main.go:84      Sending message {"seq": 10, "payload": "ping 10"}
+2026-05-19T19:15:13.669+0530    INFO    nura-assignment/main.go:35      webSocket echo received {"counter": 10}
+2026-05-19T19:15:13.671+0530    INFO    controller/processor.go:68      message printed {"source": "websocket", "label": "recieved normally ", "counter": 10, "echo": "ping 10", "ts": 1779198313277}
+2026-05-19T19:15:23.409+0530    INFO    nura-assignment/main.go:84      Sending message {"seq": 11, "payload": "ping 11"}
+2026-05-19T19:15:33.411+0530    INFO    nura-assignment/main.go:84      Sending message {"seq": 12, "payload": "ping 12"}
+2026-05-19T19:15:43.422+0530    INFO    nura-assignment/main.go:84      Sending message {"seq": 13, "payload": "ping 13"}
+2026-05-19T19:15:43.696+0530    WARN    nura-assignment/main.go:24      receiver stopped        {"error": "websocket: close 1011 (internal server error): Injected error"}
+main.startReceiver.func1
+        D:/nura-assignment/main.go:24
+2026-05-19T19:15:53.427+0530    INFO    nura-assignment/main.go:84      Sending message {"seq": 14, "payload": "ping 14"}
+2026-05-19T19:15:53.427+0530    WARN    nura-assignment/main.go:108     write failed, reconnecting...   {"seq": 14, "error": "websocket: close sent"}
+main.sendMessages
+        D:/nura-assignment/main.go:108
+main.main
+        D:/nura-assignment/main.go:198
+runtime.main
+        C:/Program Files/Go/src/runtime/proc.go:271
+2026-05-19T19:15:54.220+0530    INFO    nura-assignment/main.go:61      websocket connected
+2026-05-19T19:15:54.221+0530    INFO    nura-assignment/main.go:84      Sending message {"seq": 14, "payload": "ping 14"}
+2026-05-19T19:15:54.465+0530    INFO    nura-assignment/main.go:35      webSocket echo received {"counter": 14}
+2026-05-19T19:15:54.467+0530    WARN    controller/processor.go:45      gap detected, queuing this message      {"expected": 11, "received": 14}
+nura-mobility-client/controller.(*MessageOrderManager).ProcessIncomingMessage
+        D:/nura-assignment/controller/processor.go:45
+main.startReceiver.func1
+        D:/nura-assignment/main.go:42
+2026-05-19T19:15:54.467+0530    INFO    controller/synchronizer.go:13   fetching server history to recover gaps {"expected_counter": 11}
+2026-05-19T19:15:54.939+0530    INFO    controller/synchronizer.go:21   Server history received {"total_messages_processed_by_server": 14}
+2026-05-19T19:15:54.939+0530    INFO    controller/processor.go:68      message printed {"source": "recovered message ", "label": "message was not echoed by the server and had to be recovered", "counter": 11, "echo": "ping 11", "ts": 1779198323287}
+2026-05-19T19:15:54.939+0530    INFO    controller/processor.go:68      message printed {"source": "recovered message ", "label": "message was not echoed by the server and had to be recovered", "counter": 12, "echo": "ping 12", "ts": 1779198333287}
+2026-05-19T19:15:54.939+0530    INFO    controller/processor.go:68      message printed {"source": "recovered message ", "label": "message was not echoed by the server and had to be recovered", "counter": 13, "echo": "ping 13", "ts": 1779198343301}
+2026-05-19T19:15:54.940+0530    INFO    controller/processor.go:87      message printed {"source": "queue", "label": "message was stored in a queue", "counter": 14, "echo": "ping 14", "ts": 1779198354102}
+2026-05-19T19:16:04.231+0530    INFO    nura-assignment/main.go:84      Sending message {"seq": 15, "payload": "ping 15"}
+2026-05-19T19:16:04.476+0530    WARN    nura-assignment/main.go:24      receiver stopped        {"error": "websocket: close 1011 (internal server error): Injected error"}
+main.startReceiver.func1
+        D:/nura-assignment/main.go:24
+2026-05-19T19:16:14.241+0530    INFO    nura-assignment/main.go:84      Sending message {"seq": 16, "payload": "ping 16"}
+2026-05-19T19:16:14.241+0530    WARN    nura-assignment/main.go:108     write failed, reconnecting...   {"seq": 16, "error": "websocket: close sent"}
+main.sendMessages
+        D:/nura-assignment/main.go:108
+main.main
+        D:/nura-assignment/main.go:198
+runtime.main
+        C:/Program Files/Go/src/runtime/proc.go:271
+2026-05-19T19:16:15.107+0530    INFO    nura-assignment/main.go:61      websocket connected
+2026-05-19T19:16:15.109+0530    INFO    nura-assignment/main.go:84      Sending message {"seq": 16, "payload": "ping 16"}
+2026-05-19T19:16:15.415+0530    WARN    nura-assignment/main.go:24      receiver stopped        {"error": "websocket: close 1011 (internal server error): Injected error"}
+main.startReceiver.func1
+        D:/nura-assignment/main.go:24
+2026-05-19T19:16:25.114+0530    INFO    nura-assignment/main.go:84      Sending message {"seq": 17, "payload": "ping 17"}
+2026-05-19T19:16:25.114+0530    WARN    nura-assignment/main.go:108     write failed, reconnecting...   {"seq": 17, "error": "websocket: close sent"}
+main.sendMessages
+        D:/nura-assignment/main.go:108
+main.main
+        D:/nura-assignment/main.go:198
+runtime.main
+        C:/Program Files/Go/src/runtime/proc.go:271
+2026-05-19T19:16:26.064+0530    INFO    nura-assignment/main.go:61      websocket connected
+2026-05-19T19:16:26.065+0530    INFO    nura-assignment/main.go:84      Sending message {"seq": 17, "payload": "ping 17"}
+2026-05-19T19:16:26.319+0530    INFO    nura-assignment/main.go:35      webSocket echo received {"counter": 17}
+2026-05-19T19:16:26.324+0530    WARN    controller/processor.go:45      gap detected, queuing this message      {"expected": 15, "received": 17}
+nura-mobility-client/controller.(*MessageOrderManager).ProcessIncomingMessage
+        D:/nura-assignment/controller/processor.go:45
+main.startReceiver.func1
+        D:/nura-assignment/main.go:42
+2026-05-19T19:16:26.324+0530    INFO    controller/synchronizer.go:13   fetching server history to recover gaps {"expected_counter": 15}
+2026-05-19T19:16:26.782+0530    INFO    controller/synchronizer.go:21   Server history received {"total_messages_processed_by_server": 17}
+2026-05-19T19:16:26.782+0530    INFO    controller/processor.go:68      message printed {"source": "recovered message ", "label": "message was not echoed by the server and had to be recovered", "counter": 15, "echo": "ping 15", "ts": 1779198364113}
+2026-05-19T19:16:26.782+0530    INFO    controller/processor.go:68      message printed {"source": "recovered message ", "label": "message was not echoed by the server and had to be recovered", "counter": 16, "echo": "ping 16", "ts": 1779198374985}
+2026-05-19T19:16:26.782+0530    INFO    controller/processor.go:87      message printed {"source": "queue", "label": "message was stored in a queue", "counter": 17, "echo": "ping 17", "ts": 1779198385944}
+2026-05-19T19:16:36.070+0530    INFO    nura-assignment/main.go:84      Sending message {"seq": 18, "payload": "ping 18"}
+2026-05-19T19:16:46.076+0530    INFO    nura-assignment/main.go:84      Sending message {"seq": 19, "payload": "ping 19"}
+2026-05-19T19:16:56.079+0530    INFO    nura-assignment/main.go:84      Sending message {"seq": 20, "payload": "ping 20"}
+2026-05-19T19:17:06.085+0530    INFO    nura-assignment/main.go:84      Sending message {"seq": 21, "payload": "ping 21"}
+2026-05-19T19:17:06.345+0530    WARN    nura-assignment/main.go:24      receiver stopped        {"error": "websocket: close 1011 (internal server error): Injected error"}
+main.startReceiver.func1
+        D:/nura-assignment/main.go:24
+2026-05-19T19:17:16.094+0530    INFO    nura-assignment/main.go:84      Sending message {"seq": 22, "payload": "ping 22"}
+2026-05-19T19:17:16.094+0530    WARN    nura-assignment/main.go:108     write failed, reconnecting...   {"seq": 22, "error": "websocket: close sent"}
+main.sendMessages
+        D:/nura-assignment/main.go:108
+main.main
+        D:/nura-assignment/main.go:198
+runtime.main
+        C:/Program Files/Go/src/runtime/proc.go:271
+2026-05-19T19:17:17.168+0530    INFO    nura-assignment/main.go:61      websocket connected
+2026-05-19T19:17:17.170+0530    INFO    nura-assignment/main.go:84      Sending message {"seq": 22, "payload": "ping 22"}
+2026-05-19T19:17:17.434+0530    WARN    nura-assignment/main.go:24      receiver stopped        {"error": "websocket: close 1011 (internal server error): Injected error"}
+main.startReceiver.func1
+        D:/nura-assignment/main.go:24
+2026-05-19T19:17:27.179+0530    INFO    nura-assignment/main.go:84      Sending message {"seq": 23, "payload": "ping 23"}
+2026-05-19T19:17:27.179+0530    WARN    nura-assignment/main.go:108     write failed, reconnecting...   {"seq": 23, "error": "websocket: close sent"}
+main.sendMessages
+        D:/nura-assignment/main.go:108
+main.main
+        D:/nura-assignment/main.go:198
+runtime.main
+        C:/Program Files/Go/src/runtime/proc.go:271
+2026-05-19T19:17:28.108+0530    INFO    nura-assignment/main.go:61      websocket connected
+2026-05-19T19:17:28.121+0530    INFO    nura-assignment/main.go:84      Sending message {"seq": 23, "payload": "ping 23"}
+2026-05-19T19:17:38.125+0530    INFO    nura-assignment/main.go:84      Sending message {"seq": 24, "payload": "ping 24"}
+2026-05-19T19:17:48.140+0530    INFO    nura-assignment/main.go:84      Sending message {"seq": 25, "payload": "ping 25"}
+2026-05-19T19:17:48.403+0530    INFO    nura-assignment/main.go:35      webSocket echo received {"counter": 25}
+2026-05-19T19:17:48.404+0530    WARN    controller/processor.go:45      gap detected, queuing this message      {"expected": 18, "received": 25}
+nura-mobility-client/controller.(*MessageOrderManager).ProcessIncomingMessage
+        D:/nura-assignment/controller/processor.go:45
+main.startReceiver.func1
+        D:/nura-assignment/main.go:42
+2026-05-19T19:17:48.404+0530    INFO    controller/synchronizer.go:13   fetching server history to recover gaps {"expected_counter": 18}
+2026-05-19T19:17:48.913+0530    INFO    controller/synchronizer.go:21   Server history received {"total_messages_processed_by_server": 25}
+2026-05-19T19:17:48.913+0530    INFO    controller/processor.go:68      message printed {"source": "recovered message ", "label": "message was not echoed by the server and had to be recovered", "counter": 18, "echo": "ping 18", "ts": 1779198395951}
+2026-05-19T19:17:48.914+0530    INFO    controller/processor.go:68      message printed {"source": "recovered message ", "label": "message was not echoed by the server and had to be recovered", "counter": 19, "echo": "ping 19", "ts": 1779198405956}
+2026-05-19T19:17:48.914+0530    INFO    controller/processor.go:68      message printed {"source": "recovered message ", "label": "message was not echoed by the server and had to be recovered", "counter": 20, "echo": "ping 20", "ts": 1779198415960}
+2026-05-19T19:17:48.914+0530    INFO    controller/processor.go:68      message printed {"source": "recovered message ", "label": "message was not echoed by the server and had to be recovered", "counter": 21, "echo": "ping 21", "ts": 1779198425964}
+2026-05-19T19:17:48.917+0530    INFO    controller/processor.go:68      message printed {"source": "recovered message ", "label": "message was not echoed by the server and had to be recovered", "counter": 22, "echo": "ping 22", "ts": 1779198437049}
+2026-05-19T19:17:48.917+0530    INFO    controller/processor.go:68      message printed {"source": "recovered message ", "label": "message was not echoed by the server and had to be recovered", "counter": 23, "echo": "ping 23", "ts": 1779198447997}
+2026-05-19T19:17:48.917+0530    INFO    controller/processor.go:68      message printed {"source": "recovered message ", "label": "message was not echoed by the server and had to be recovered", "counter": 24, "echo": "ping 24", "ts": 1779198458002}
+2026-05-19T19:17:48.917+0530    INFO    controller/processor.go:87      message printed {"source": "queue", "label": "message was stored in a queue", "counter": 25, "echo": "ping 25", "ts": 1779198468018}
+2026-05-19T19:17:58.154+0530    INFO    nura-assignment/main.go:84      Sending message {"seq": 26, "payload": "ping 26"}
+2026-05-19T19:17:58.428+0530    INFO    nura-assignment/main.go:35      webSocket echo received {"counter": 26}
+2026-05-19T19:17:58.432+0530    INFO    controller/processor.go:68      message printed {"source": "websocket", "label": "recieved normally ", "counter": 26, "echo": "ping 26", "ts": 1779198478032}
+2026-05-19T19:18:08.170+0530    INFO    nura-assignment/main.go:84      Sending message {"seq": 27, "payload": "ping 27"}
+2026-05-19T19:18:08.433+0530    WARN    nura-assignment/main.go:24      receiver stopped        {"error": "websocket: close 1011 (internal server error): Injected error"}
+main.startReceiver.func1
+        D:/nura-assignment/main.go:24
+2026-05-19T19:18:18.186+0530    INFO    nura-assignment/main.go:84      Sending message {"seq": 28, "payload": "ping 28"}
+2026-05-19T19:18:18.186+0530    WARN    nura-assignment/main.go:108     write failed, reconnecting...   {"seq": 28, "error": "websocket: close sent"}
+main.sendMessages
+        D:/nura-assignment/main.go:108
+main.main
+        D:/nura-assignment/main.go:198
+runtime.main
+        C:/Program Files/Go/src/runtime/proc.go:271
+2026-05-19T19:18:19.114+0530    INFO    nura-assignment/main.go:61      websocket connected
+2026-05-19T19:18:19.117+0530    INFO    nura-assignment/main.go:84      Sending message {"seq": 28, "payload": "ping 28"}
+2026-05-19T19:18:19.378+0530    WARN    nura-assignment/main.go:24      receiver stopped        {"error": "websocket: close 1011 (internal server error): Injected error"}
+main.startReceiver.func1
+        D:/nura-assignment/main.go:24
+2026-05-19T19:18:29.122+0530    INFO    nura-assignment/main.go:84      Sending message {"seq": 29, "payload": "ping 29"}
+2026-05-19T19:18:29.123+0530    WARN    nura-assignment/main.go:108     write failed, reconnecting...   {"seq": 29, "error": "websocket: close sent"}
+main.sendMessages
+        D:/nura-assignment/main.go:108
+main.main
+        D:/nura-assignment/main.go:198
+runtime.main
+        C:/Program Files/Go/src/runtime/proc.go:271
+2026-05-19T19:18:30.075+0530    INFO    nura-assignment/main.go:61      websocket connected
+2026-05-19T19:18:30.076+0530    INFO    nura-assignment/main.go:84      Sending message {"seq": 29, "payload": "ping 29"}
+2026-05-19T19:18:40.081+0530    INFO    nura-assignment/main.go:84      Sending message {"seq": 30, "payload": "ping 30"}
+2026-05-19T19:18:40.342+0530    INFO    nura-assignment/main.go:35      webSocket echo received {"counter": 30}
+2026-05-19T19:18:40.343+0530    WARN    controller/processor.go:45      gap detected, queuing this message      {"expected": 27, "received": 30}
+nura-mobility-client/controller.(*MessageOrderManager).ProcessIncomingMessage
+        D:/nura-assignment/controller/processor.go:45
+main.startReceiver.func1
+        D:/nura-assignment/main.go:42
+2026-05-19T19:18:40.343+0530    INFO    controller/synchronizer.go:13   fetching server history to recover gaps {"expected_counter": 27}
+2026-05-19T19:18:40.732+0530    INFO    controller/synchronizer.go:21   Server history received {"total_messages_processed_by_server": 30}
+2026-05-19T19:18:40.733+0530    INFO    controller/processor.go:68      message printed {"source": "recovered message ", "label": "message was not echoed by the server and had to be recovered", "counter": 27, "echo": "ping 27", "ts": 1779198488048}
+2026-05-19T19:18:40.734+0530    INFO    controller/processor.go:68      message printed {"source": "recovered message ", "label": "message was not echoed by the server and had to be recovered", "counter": 28, "echo": "ping 28", "ts": 1779198498995}
+2026-05-19T19:18:40.734+0530    INFO    controller/processor.go:68      message printed {"source": "recovered message ", "label": "message was not echoed by the server and had to be recovered", "counter": 29, "echo": "ping 29", "ts": 1779198509952}
+2026-05-19T19:18:40.734+0530    INFO    controller/processor.go:87      message printed {"source": "queue", "label": "message was stored in a queue", "counter": 30, "echo": "ping 30", "ts": 1779198519961}
+2026-05-19T19:18:50.089+0530    INFO    nura-assignment/main.go:209     waiting for delayed websocket frames
+2026-05-19T19:18:55.100+0530    INFO    nura-assignment/main.go:214     send loop complete, performing final recovery sweep
+2026-05-19T19:18:55.100+0530    INFO    controller/synchronizer.go:13   fetching server history to recover gaps {"expected_counter": 31}
+2026-05-19T19:18:55.471+0530    INFO    controller/synchronizer.go:21   Server history received {"total_messages_processed_by_server": 30}
+2026-05-19T19:18:55.471+0530    INFO    controller/validator.go:19      final verification      {"total_sent": 30, "total_printed": 30, "all_counters_present": true, "monotonically_increasing": true}
+2026-05-19T19:18:55.472+0530    INFO    nura-assignment/main.go:228     process completed successfully
+PS D:\nura-assignment> 
