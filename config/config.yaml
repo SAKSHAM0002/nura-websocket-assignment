@@ -1,0 +1,10 @@
+server:
+  base_url: "https://interview.nuraemobility.co.in"
+  websocket_url: "wss://interview.nuraemobility.co.in/ws?token=46d4207a-159d-4c58-bd25-d1b5c4bf3f11"
+  token: "46d4207a-159d-4c58-bd25-d1b5c4bf3f11"
+
+client_config:
+  total_messages: 30
+  receive_timeout_milliseconds: 2000
+  network_timeout_seconds: 10
+  send_delay_milliseconds: 10000
