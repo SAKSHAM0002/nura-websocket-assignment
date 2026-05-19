@@ -201,9 +201,6 @@ This layer is treated as:
 nura-assignment/
 │
 ├── config/
-│   └── config.json
-│
-├── config/
 │   └── config.yaml
 │
 ├── controller/
